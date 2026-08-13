@@ -19,7 +19,7 @@
 
 
 ### Краткая информация о данных
-....
+[Папка с базами данных, необходимых для проекта](https://drive.google.com/drive/folders/1_Y2TaK85P4JPYp2Le0-VQAvBx8gtAvOg?usp=sharing)
 
 :arrow_up:[к оглавлению](.README.md#Оглавление)
 
